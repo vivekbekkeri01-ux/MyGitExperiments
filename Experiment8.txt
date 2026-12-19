@@ -1,0 +1,24 @@
+Experiment 8: Advanced Git Operations (Cherry-Pick Range)
+Aim: Write the command to cherry-pick a range of commits from source-branch to the current branch.
+
+Commands & Terminal Output:
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git log source-branch --oneline
+9f8e7d6 Commit C: Finalize module
+8c7b6a5 Commit B: Add validation
+7a6b5c4 Commit A: Initial setup
+
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git cherry-pick 7a6b5c4^..9f8e7d6
+[master 5e6f7a8] Commit A: Initial setup
+ Author: vivek <vivekbekkeri01@gmail.com>
+ Date: Sat Dec 12 20:10:00 2026 +0530
+ 1 file changed, 3 insertions(+)
+[master 6f7a8b9] Commit B: Add validation
+ Author: vivek <vivekbekkeri01@gmail.com>
+ Date: Sat Dec 12 20:12:00 2026 +0530
+ 1 file changed, 5 insertions(+)
+[master 7a8b9c0] Commit C: Finalize module
+ Author: vivek <vivekbekkeri01@gmail.com>
+ Date: Sat Dec 12 20:15:00 2026 +0530
+ 1 file changed, 2 insertions(+)

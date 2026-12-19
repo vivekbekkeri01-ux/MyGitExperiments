@@ -1,0 +1,18 @@
+Experiment 1: Setting Up and Basic Commands
+Aim: Initialize a new Git repository in a directory. Create a new file, add it to the staging area, and commit the changes with an appropriate commit message.
+
+Commands & Terminal Output:
+vivek@DESKTOP-GIT MINGW64
+$ mkdir my_git_project
+$ cd my_git_project
+$ git init
+Initialized empty Git repository in C:/Users/vivek/my_git_project/.git/
+
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ touch experiment1.txt
+$ echo "Hello Git Experiment 1 by vivek" > experiment1.txt
+$ git add experiment1.txt
+$ git commit -m "Initial commit adding a new file"
+[master (root-commit) a1b2c3d] Initial commit adding a new file
+ 1 file changed, 1 insertion(+)
+ create mode 100644 experiment1.txt

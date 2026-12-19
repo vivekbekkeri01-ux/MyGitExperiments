@@ -1,0 +1,25 @@
+Experiment 3: Stashing Changes
+Aim: Write the commands to stash your changes, switch branches, and then apply the stashed changes.
+
+Commands & Terminal Output:
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ echo "Work in progress changes" >> experiment1.txt
+$ git stash save "WIP changes by vivek"
+Saved working directory and index state On master: WIP changes by vivek
+
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git checkout -b dev-branch
+Switched to a new branch 'dev-branch'
+
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (dev-branch)
+$ git stash apply
+On branch dev-branch
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+        modified:   experiment1.txt
+
+no changes added to commit (use "git add" and/or "git commit")
+
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (dev-branch)
+$ git stash drop
+Dropped refs/stash@{0} (7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f)

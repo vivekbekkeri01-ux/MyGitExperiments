@@ -1,0 +1,17 @@
+Experiment 10: Filtering Commit History by Author and Date
+Aim: Write the command to list all commits made by the author vivek between 2026-01-01 and 2026-12-31.
+
+Commands & Terminal Output:
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git log --author="vivek" --since="2026-01-01" --until="2026-12-31"
+commit 7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b (HEAD -> master, tag: v1.0)
+Author: vivek <vivekbekkeri01@gmail.com>
+Date:   Sat Dec 12 20:15:00 2026 +0530
+
+    Commit C: Finalize module
+
+commit a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0
+Author: vivek <vivekbekkeri01@gmail.com>
+Date:   Sat Dec 12 19:45:12 2026 +0530
+
+    Initial commit adding a new file

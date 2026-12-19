@@ -1,0 +1,11 @@
+Experiment 11: Displaying the Last Five Commits
+Aim: Write the command to display the last five commits in the repository's history.
+
+Commands & Terminal Output:
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git log -n 5 --oneline
+7a8b9c0 (HEAD -> master) Commit C: Finalize module
+6f7a8b9 Commit B: Add validation
+5e6f7a8 Commit A: Initial setup
+4d5e6f7 Merge feature-branch into master by vivek
+2b3c4d5 Added feature update

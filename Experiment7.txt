@@ -1,0 +1,14 @@
+Experiment 7: Git Tags and Releases
+Aim: Write the command to create a lightweight Git tag named v1.0 for a commit in your local repository and push it to the remote repository.
+
+Commands & Terminal Output:
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git tag v1.0 HEAD
+$ git tag
+v1.0
+
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git push origin v1.0
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0
+To https://github.com/vivek/MyGitExperiments.git
+ * [new tag]         v1.0 -> v1.0

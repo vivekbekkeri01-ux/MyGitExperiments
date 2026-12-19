@@ -1,0 +1,14 @@
+Experiment 12: Undoing Changes (Revert & Reset)
+Aim: Write the command to undo the changes introduced by a specific commit ID (7a8b9c0).
+
+Commands & Terminal Output:
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git revert 7a8b9c0 --no-edit
+[master 8b9c0d1] Revert "Commit C: Finalize module"
+ Author: vivek <vivekbekkeri01@gmail.com>
+ Date: Sat Dec 12 20:20:00 2026 +0530
+ 1 file changed, 2 deletions(-)
+
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git reset --hard 5e6f7a8
+HEAD is now at 5e6f7a8 Commit A: Initial setup

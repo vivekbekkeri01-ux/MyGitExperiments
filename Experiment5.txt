@@ -1,0 +1,16 @@
+Experiment 5: Fetching and Rebasing with Remote Branches
+Aim: Fetch the latest changes from a remote repository and rebase your local branch onto the updated remote branch.
+
+Commands & Terminal Output:
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git fetch
+remote: Enumerating objects: 5, done.
+remote: Counting objects: 100% (5/5), done.
+remote: Total 3 (delta 0), reused 3 (delta 0), pack-reused 0
+Unpacking objects: 100% (3/3), 285 bytes | 95.00 KiB/s, done.
+From https://github.com/vivek/MyGitExperiments
+   2b3c4d5..4d5e6f7  master     -> origin/master
+
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git rebase origin/master
+Successfully rebased and updated refs/heads/master.

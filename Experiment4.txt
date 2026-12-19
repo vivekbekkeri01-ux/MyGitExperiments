@@ -1,0 +1,13 @@
+Experiment 4: Collaboration and Remote Repositories (Clone)
+Aim: Clone a remote Git repository to your local machine.
+
+Commands & Terminal Output:
+vivek@DESKTOP-GIT MINGW64
+$ git clone https://github.com/vivek/MyGitExperiments.git
+Cloning into 'MyGitExperiments'...
+remote: Enumerating objects: 12, done.
+remote: Counting objects: 100% (12/12), done.
+remote: Compressing objects: 100% (8/8), done.
+remote: Total 12 (delta 2), reused 10 (delta 1), pack-reused 0
+Receiving objects: 100% (12/12), 4.15 KiB | 1.38 MiB/s, done.
+Resolving deltas: 100% (2/2), done.

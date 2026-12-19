@@ -1,0 +1,10 @@
+Experiment 6: Merging with a Custom Commit Message
+Aim: Write the command to merge feature-branch into master while providing a custom commit message for the merge.
+
+Commands & Terminal Output:
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git merge feature-branch --no-ff -m "Merge feature-branch into master by vivek"
+Merge made by the 'ort' strategy.
+ feature.txt | 2 ++
+ 1 file changed, 2 insertions(+)
+ create mode 100644 feature.txt

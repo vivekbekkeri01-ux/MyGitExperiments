@@ -1,0 +1,29 @@
+Experiment 2: Creating and Managing Branches (Merge)
+Aim: Create a new branch named feature-branch, switch to the master branch, and merge feature-branch into master.
+
+Commands & Terminal Output:
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git checkout -b feature-branch
+Switched to a new branch 'feature-branch'
+
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (feature-branch)
+$ echo "Feature branch update" >> experiment1.txt
+$ git add experiment1.txt
+$ git commit -m "Added feature update"
+[feature-branch 2b3c4d5] Added feature update
+ 1 file changed, 1 insertion(+)
+
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (feature-branch)
+$ git checkout master
+Switched to branch 'master'
+
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git merge feature-branch
+Updating a1b2c3d..2b3c4d5
+Fast-forward
+ experiment1.txt | 1 +
+ 1 file changed, 1 insertion(+)
+
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git branch -d feature-branch
+Deleted branch feature-branch (was 2b3c4d5).

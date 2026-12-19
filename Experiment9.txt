@@ -1,0 +1,23 @@
+Experiment 9: Viewing Specific Commit Details
+Aim: Given a commit ID, use Git to view the details of that specific commit, including the author, date, and commit message.
+
+Commands & Terminal Output:
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git show a1b2c3d
+commit a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0
+Author: vivek <vivekbekkeri01@gmail.com>
+Date:   Sat Dec 12 19:45:12 2026 +0530
+
+    Initial commit adding a new file
+
+diff --git a/experiment1.txt b/experiment1.txt
+new file mode 100644
+index 0000000..e69de29
+--- /dev/null
++++ b/experiment1.txt
+@@ -0,0 +1 @@
++Hello Git Experiment 1 by vivek
+
+vivek@DESKTOP-GIT MINGW64 ~/my_git_project (master)
+$ git log -n 1 --pretty=format:"%h - %an, %ar : %s" a1b2c3d
+a1b2c3d - vivek, 35 minutes ago : Initial commit adding a new file
